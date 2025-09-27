@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated files
+captures/
+output.json
+
+# Android Studio
+.cxx/
+.externalNativeBuild/
+
+# Keystore (nếu chứa key signing)
+*.jks
+*.keystore
+
+# Misc
+*.apk
+*.aab
+*.dex
+*.class
+*.so
+*.swp
